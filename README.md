@@ -13,6 +13,8 @@ The project focuses not only on detection performance, but also on **evaluating 
 - **Explainability:** CAM-based methods (e.g., EigenCAM, Grad-CAM variants)  
 - **Evaluation Metrics:**
   - Intersection over Union (IoU) between CAMs and ground truth
+  - Energy-Based Pointing Game (EBPG)
+  - Faithfulness Metrics (Insertion & Deletion AUC)
   - KL Divergence between saliency maps and parasite bounding boxes
   - Per-bounding-box and whole-image analysis
 
